@@ -140,7 +140,7 @@
       }
 
       formError.hidden = true;
-      var subject = 'Website inquiry — ' + serviceSelect.value + ' — ' + name.value.trim();
+      var subject = '[Steward Website Request] ' + serviceSelect.value + ' — ' + name.value.trim();
       var body = [
         'Name: ' + name.value.trim(),
         'Reach me at: ' + contact.value.trim(),
@@ -148,7 +148,7 @@
         '',
         message.value.trim(),
         '',
-        '— Sent from the Steward Asset Recovery LLC website contact form'
+        '— Sent from keepher50.github.io. For Red: verify this request, then handle it or route it to the right agent.'
       ].join('\n');
 
       var mailto = 'mailto:jsteward50.sj@proton.me'
